@@ -1,0 +1,11 @@
+# Core dependencies for the glass-box PPO notebooks.
+# On Linux + CUDA (e.g. an H100), `pip install torch` pulls the CUDA build automatically.
+# On macOS it pulls the MPS-capable build. No extra index URL needed.
+torch>=2.4
+transformers>=4.44
+matplotlib>=3.7
+ipywidgets>=8.0
+
+# Only needed to run the notebooks as a Jupyter kernel:
+ipykernel>=6.29
+notebook>=7.0
